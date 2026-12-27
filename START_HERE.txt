@@ -1,0 +1,44 @@
+TWIGGY GENIE - ROUND 2 PROJECT
+================================
+
+FIRST: Use Python 3.11 or Python 3.12 on your laptop.
+
+RUN ON WINDOWS
+--------------
+1. Extract this ZIP file.
+2. Open the extracted Twiggy_Genie_Round2 folder.
+3. Double-click run_windows.bat.
+4. Let it install the required packages. Keep the black terminal open.
+5. Open Chrome and go to http://127.0.0.1:8000
+6. Create an account and test Genie.
+
+Try this prompt in Genie:
+"Order something spicy under 300 rupees, no peanuts, I am vegetarian, and it should arrive in 30 minutes."
+
+TEST THE PROJECT
+----------------
+Open PowerShell in the project folder and run:
+    .\.venv\Scripts\python.exe -m pytest -q
+    .\.venv\Scripts\python.exe -m evals.run_evals
+
+The bundled test results use demo data only. Do not claim they are results on the challenge dataset.
+
+IMPORT THE OFFICIAL INDIA AI OPEN DATASET
+-----------------------------------------
+Download the challenge JSON/CSV files from the Round 2 page and copy them into this project's data folder.
+Use the appropriate command from README.md, for example:
+    python -m app.import_data --json "data/your_official_file.json" --replace
+or:
+    python -m app.import_data --csv "data/your_official_file.csv" --replace
+
+Check the imported restaurant and dish counts and inspect diet/allergen fields. Then rerun tests and evaluations. Do not upload private challenge data to GitHub if the challenge terms do not allow it.
+
+GITHUB PUSH
+-----------
+Read the final section of README.md. Create a NEW PUBLIC GitHub repository after the brief unlock time, then run the git commands shown there from this project folder. Replace YOUR_GITHUB_USERNAME with your GitHub username.
+
+IMPORTANT
+---------
+- Do not upload .env, API keys, passwords, tokens, local database files, or restricted challenge data.
+- Read README.md, ARCHITECTURE.md and WALKTHROUGH.md. You must understand the code because the evaluation includes a 20-minute code walkthrough.
+- The project is a strong starting implementation, but no project can guarantee Round 3 selection. Verify it against the official dataset and the evaluator's live MCP tests before submitting.
